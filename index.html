@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eslam Ayman — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─────────────────────────────────────────────── -->
+  <header id="navbar">
+    <nav class="nav-inner">
+      <a class="nav-logo" href="#" data-page="home">
+        <span class="logo-bracket">&lt;</span>EA<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" data-page="home"    class="nav-link active">Home</a></li>
+        <li><a href="#" data-page="about"   class="nav-link">About</a></li>
+        <li><a href="#" data-page="skills"  class="nav-link">Skills</a></li>
+        <li><a href="#" data-page="education" class="nav-link">Education</a></li>
+        <li><a href="#" data-page="contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Light / Dark toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ─── PAGE CONTAINER ────────────────────────────────────────── -->
+  <main id="app">
+
+    <!-- ══════════════ HOME ══════════════ -->
+    <section class="page active" id="page-home">
+      <!-- Animated grid background -->
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span class="mono">Available for Internship</span>
+        </div>
+
+        <h1 class="hero-name">
+          <span class="line-1">Eslam</span>
+          <span class="line-2">Ayman</span>
+        </h1>
+
+        <p class="hero-tagline">
+          Electronics Engineering Student &amp; 
+          <span class="rotating-text" id="rotatingText">Cybersecurity Enthusiast</span>
+        </p>
+
+        <p class="hero-desc">
+          Building automation tools, embedded systems, and web solutions 
+          while pursuing a passion for penetration testing and full-stack development.
+        </p>
+
+        <div class="hero-cta">
+          <button class="btn-primary" data-page="about">Explore My Work</button>
+          <button class="btn-ghost" data-page="contact">Get In Touch</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">55+</span>
+            <span class="stat-label">YouTube Videos</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num">4K+</span>
+            <span class="stat-label">Channel Views</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Training Hours</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating tech badges -->
+      <div class="hero-badges" aria-hidden="true">
+        <span class="badge b1">Python</span>
+        <span class="badge b2">C / C++</span>
+        <span class="badge b3">Embedded C</span>
+        <span class="badge b4">Selenium</span>
+        <span class="badge b5">Git</span>
+        <span class="badge b6">Pentesting</span>
+      </div>
+    </section>
+
+    <!-- ══════════════ ABOUT ══════════════ -->
+    <section class="page" id="page-about">
+      <div class="page-inner">
+        <header class="page-header">
+          <span class="mono page-tag">// 01 — about</span>
+          <h2 class="page-title">About Me</h2>
+        </header>
+
+        <div class="about-grid">
+          <!-- Left: avatar + quick facts -->
+          <div class="about-left">
+            <div class="avatar-wrap">
+              <div class="avatar-ring"></div>
+              <div class="avatar-initials">EA</div>
+              <div class="avatar-status">
+                <span class="status-dot"></span> Open to Opportunities
+              </div>
+            </div>
+
+            <div class="quick-facts">
+              <div class="fact">
+                <span class="fact-icon">📍</span>
+                <div>
+                  <span class="fact-label">Location</span>
+                  <span class="fact-val">Egypt</span>
+                </div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">🎓</span>
+                <div>
+                  <span class="fact-label">University</span>
+                  <span class="fact-val">Al-Manoufia University</span>
+                </div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">💼</span>
+                <div>
+                  <span class="fact-label">Status</span>
+                  <span class="fact-val">Freelancing &amp; Studying</span>
+                </div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">🗣️</span>
+                <div>
+                  <span class="fact-label">Languages</span>
+                  <span class="fact-val">Arabic · English · German (Basic)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: summary + experience -->
+          <div class="about-right">
+            <div class="about-summary">
+              <h3>Professional Summary</h3>
+              <p>
+                Electronics Engineering student at Al-Mennofia University (Computer Engineering Department) with hands-on experience in C/C++ programming, embedded systems, and Python-based automation. Active freelancer delivering web scraping and data automation solutions on Mostaqel and Freelancer platforms.
+              </p>
+              <p>
+                Passionate about cybersecurity — particularly penetration testing — and full-stack web development, with ongoing self-directed learning in both domains. Proven ability to lead technical workshops and mentor engineering students. Seeking an internship in <strong>Penetration Testing</strong> or <strong>Web Development</strong>.
+              </p>
+            </div>
+
+            <!-- Experience timeline -->
+            <h3 class="section-sub">Experience</h3>
+            <div class="timeline">
+
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-body">
+                  <div class="tl-header">
+                    <span class="tl-role">Python Web Scraping &amp; Automation Developer</span>
+                    <span class="tl-date mono">2025 – Present</span>
+                  </div>
+                  <span class="tl-org">Freelance · Mostaqel &amp; Freelancer</span>
+                  <ul class="tl-list">
+                    <li>Automated web scraping workflows using Python, Playwright &amp; Selenium</li>
+                    <li>Extracted structured data from diverse websites for client analytics</li>
+                    <li>Managed extracted data in MySQL databases for efficient querying</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-body">
+                  <div class="tl-header">
+                    <span class="tl-role">E-Commerce Content Management</span>
+                    <span class="tl-date mono">Nov 2025 – Jan 2026</span>
+                  </div>
+                  <span class="tl-org">Talabaty Plus · Part-Time</span>
+                  <ul class="tl-list">
+                    <li>Managed and updated product listings including titles, descriptions &amp; images</li>
+                    <li>Improved content quality and product presentation standards</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Projects -->
+            <h3 class="section-sub">Selected Projects</h3>
+            <div class="project-cards">
+
+              <div class="proj-card">
+                <div class="proj-top">
+                  <span class="proj-icon mono">{}</span>
+                  <span class="proj-year mono">2025</span>
+                </div>
+                <h4>FormDs Daily Filings Scraper</h4>
+                <p>Python scraper using Requests &amp; BeautifulSoup to collect same-day FormDs data, export to Excel, and load into a normalized MySQL schema.</p>
+                <div class="proj-tags">
+                  <span>Python</span><span>BeautifulSoup</span><span>MySQL</span>
+                </div>
+              </div>
+
+              <div class="proj-card">
+                <div class="proj-top">
+                  <span class="proj-icon mono">{}</span>
+                  <span class="proj-year mono">2025</span>
+                </div>
+                <h4>Tadarab Course Downloader</h4>
+                <p>Playwright-based automation tool for login, course navigation, lesson capture, and organized downloading with retry handling &amp; failure logging.</p>
+                <div class="proj-tags">
+                  <span>Playwright</span><span>Python</span><span>Automation</span>
+                </div>
+              </div>
+
+              <div class="proj-card">
+                <div class="proj-top">
+                  <span class="proj-icon mono">{}</span>
+                  <span class="proj-year mono">2025</span>
+                </div>
+                <h4>Social &amp; E-Commerce Scrapers</h4>
+                <p>Scrapers for Google, YouTube, X, Instagram, TikTok, Amazon, Noon, Carrefour and more — covering social media &amp; major e-commerce platforms.</p>
+                <div class="proj-tags">
+                  <span>Selenium</span><span>Python</span><span>E-Commerce</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ SKILLS ══════════════ -->
+    <section class="page" id="page-skills">
+      <div class="page-inner">
+        <header class="page-header">
+          <span class="mono page-tag">// 02 — skills</span>
+          <h2 class="page-title">Skills &amp; Tools</h2>
+        </header>
+
+        <div class="skills-grid">
+
+          <div class="skill-category">
+            <div class="cat-header">
+              <span class="cat-icon">⌨️</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span class="skill-name">Python</span>
+                <div class="bar-track"><div class="bar-fill" style="--pct:88%"></div></div>
+                <span class="mono skill-pct">88%</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">C / C++</span>
+                <div class="bar-track"><div class="bar-fill" style="--pct:80%"></div></div>
+                <span class="mono skill-pct">80%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="cat-header">
+              <span class="cat-icon">🔒</span>
+              <h3>Cybersecurity &amp; Networking</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span class="skill-name">Network Fundamentals</span>
+                <div class="bar-track"><div class="bar-fill" style="--pct:70%"></div></div>
+                <span class="mono skill-pct">70%</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Penetration Testing</span>
+                <div class="bar-track"><div class="bar-fill" style="--pct:45%"></div></div>
+                <span class="mono skill-pct">In Progress</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="cat-icon-row">
+              <span class="cat-icon">🤖</span>
+              <h3>Web Scraping &amp; Automation</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="chip">BeautifulSoup</span>
+              <span class="chip">Playwright</span>
+              <span class="chip">Selenium</span>
+              <span class="chip">Requests</span>
+              <span class="chip">MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="cat-icon-row">
+              <span class="cat-icon">🛠️</span>
+              <h3>Embedded Systems</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="chip">Embedded C</span>
+              <span class="chip">Microcontroller Programming</span>
+              <span class="chip">Hardware Interfacing</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="cat-icon-row">
+              <span class="cat-icon">🌐</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">Database Fundamentals</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="cat-icon-row">
+              <span class="cat-icon">📚</span>
+              <h3>CS Fundamentals</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="chip">OOP</span>
+              <span class="chip">Data Structures</span>
+              <span class="chip">Algorithms</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="soft-skills-section">
+          <h3 class="section-sub">Soft Skills</h3>
+          <div class="soft-grid">
+            <div class="soft-item">
+              <span class="soft-num mono">01</span>
+              <span>Leadership</span>
+            </div>
+            <div class="soft-item">
+              <span class="soft-num mono">02</span>
+              <span>Team Management</span>
+            </div>
+            <div class="soft-item">
+              <span class="soft-num mono">03</span>
+              <span>Teaching &amp; Mentoring</span>
+            </div>
+            <div class="soft-item">
+              <span class="soft-num mono">04</span>
+              <span>Critical Thinking</span>
+            </div>
+            <div class="soft-item">
+              <span class="soft-num mono">05</span>
+              <span>Time Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ EDUCATION ══════════════ -->
+    <section class="page" id="page-education">
+      <div class="page-inner">
+        <header class="page-header">
+          <span class="mono page-tag">// 03 — education</span>
+          <h2 class="page-title">Education &amp; Activities</h2>
+        </header>
+
+        <!-- Degree card -->
+        <div class="degree-card">
+          <div class="degree-left">
+            <span class="degree-badge mono">B.Sc.</span>
+            <div class="degree-lines">
+              <h3>Electronics Engineering</h3>
+              <span class="degree-dept">Computer Engineering Department</span>
+              <span class="degree-uni">Al-Manoufia University · Faculty of Electronic Engineering (FEE)</span>
+            </div>
+          </div>
+          <div class="degree-right">
+            <span class="degree-years mono">2023 – 2028</span>
+            <span class="degree-grade">Grade: Very Good</span>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+
+          <!-- Leadership & Teaching -->
+          <div class="edu-col">
+            <h3 class="edu-col-title">
+              <span class="col-dot teaching"></span> Leadership &amp; Teaching
+            </h3>
+
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-role">Instructor — Code-Baker'10 Bootcamp</span>
+                <span class="mono edu-date">2023 – 2024</span>
+              </div>
+              <span class="edu-org">IEEE Al-Azhar Student Branch</span>
+              <p>Delivered coding workshops on embedded systems and programming fundamentals to student cohorts.</p>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-role">Instructor — Embedded C</span>
+                <span class="mono edu-date">2024 – 2025</span>
+              </div>
+              <span class="edu-org">DGDC Al-Azhar</span>
+              <p>Delivered 50+ training hours of hands-on Embedded C sessions, covering fundamentals through advanced topics.</p>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-role">Educational Content Creator — Code with Eslam</span>
+                <span class="mono edu-date">2024 – Present</span>
+              </div>
+              <span class="edu-org">FEE — Uploader Team</span>
+              <p>Published 55+ YouTube videos covering programming &amp; academic topics, reaching 4,000+ views.</p>
+            </div>
+          </div>
+
+          <!-- Volunteering -->
+          <div class="edu-col">
+            <h3 class="edu-col-title">
+              <span class="col-dot volunteer"></span> Volunteering &amp; Activities
+            </h3>
+
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-role">Member — IEEE Al-Azhar Student Branch</span>
+                <span class="mono edu-date">2023 – Present</span>
+              </div>
+              <span class="edu-org">Al-Azhar University</span>
+              <p>Active in Embedded Systems (2023–24), Advanced Embedded Systems (2024–25), and currently Cybersecurity &amp; Web Development Committees.</p>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-role">Member — Student Union</span>
+                <span class="mono edu-date">2023 – Present</span>
+              </div>
+              <span class="edu-org">FEE</span>
+              <p>Elected member contributing to academic &amp; extracurricular initiatives; co-organized the annual Ramadan Iftar event.</p>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-role">Member — Control Exhibition (OC &amp; PR)</span>
+                <span class="mono edu-date">2025 – Present</span>
+              </div>
+              <span class="edu-org">FEE</span>
+              <p>Organizing Committee Member for the college career fair; fulfilled Public Relations role for outreach activities.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section class="page" id="page-contact">
+      <div class="page-inner">
+        <header class="page-header">
+          <span class="mono page-tag">// 04 — contact</span>
+          <h2 class="page-title">Get In Touch</h2>
+        </header>
+
+        <div class="contact-grid">
+
+          <!-- Left: info + socials -->
+          <div class="contact-info">
+            <p class="contact-intro">
+              I'm currently open to internship opportunities in <strong>Penetration Testing</strong> and <strong>Web Development</strong>. Whether you have a project, opportunity, or just want to connect — my inbox is always open.
+            </p>
+
+            <div class="contact-items">
+              <a class="contact-item" href="mailto:eslamayman2611@gmail.com">
+                <span class="ci-icon">✉️</span>
+                <div>
+                  <span class="ci-label">Email</span>
+                  <span class="ci-val">eslamayman2611@gmail.com</span>
+                </div>
+              </a>
+              <a class="contact-item" href="https://wa.me/201126111919" target="_blank" rel="noopener">
+                <span class="ci-icon">📱</span>
+                <div>
+                  <span class="ci-label">Phone / WhatsApp</span>
+                  <span class="ci-val">+20 1126111919</span>
+                </div>
+              </a>
+              <a class="contact-item" href="https://linkedin.com/in/eslam-ayman2611" target="_blank" rel="noopener">
+                <span class="ci-icon">💼</span>
+                <div>
+                  <span class="ci-label">LinkedIn</span>
+                  <span class="ci-val">linkedin.com/in/eslam-ayman2611</span>
+                </div>
+              </a>
+              <a class="contact-item" href="https://github.com/eslamayman2611" target="_blank" rel="noopener">
+                <span class="ci-icon">🐙</span>
+                <div>
+                  <span class="ci-label">GitHub</span>
+                  <span class="ci-val">github.com/eslamayman2611</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: form -->
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row two-col">
+                <div class="form-group">
+                  <label for="cf-name">Full Name</label>
+                  <input type="text" id="cf-name" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="cf-email">Email Address</label>
+                  <input type="email" id="cf-email" placeholder="your@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cf-subject">Subject</label>
+                <input type="text" id="cf-subject" placeholder="What's this about?" />
+              </div>
+              <div class="form-group">
+                <label for="cf-msg">Message</label>
+                <textarea id="cf-msg" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary form-submit">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-arrow">→</span>
+              </button>
+              <p class="form-note" id="formNote"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ──────────────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="mono footer-copy">© 2025 Eslam Ayman Mohamed</span>
+      <div class="footer-links">
+        <a href="https://github.com/eslamayman2611" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/eslam-ayman2611" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:eslamayman2611@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
